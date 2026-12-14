@@ -1,0 +1,78 @@
+@import 'tailwindcss';
+@import "@fortawesome/fontawesome-free/css/all.min.css";
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+.dropdown-item:hover {
+    background-color: #dc3545; /* Bootstrap danger rengi */
+    color: white;
+}
+.dropdown-menu {
+    border-radius: 8px;
+    margin-top: 10px;
+}
+.form-backdrop {
+    position: fixed;
+    inset: -10%;
+    z-index: 0;
+    pointer-events: none;
+    background: radial-gradient(ellipse at 15% 20%, rgba(185, 50, 64, 0.3), transparent 42%), radial-gradient(ellipse at 85% 75%, rgba(86, 61, 133, 0.22), transparent 45%);
+    filter: blur(45px);
+}
+.form-page-content { position: relative; z-index: 1; }
+.hover-white:hover {
+    color: white !important;
+    text-decoration: underline !important;
+}
+.two-column .d-flex {
+    display: flex;
+    flex-wrap: wrap;
+    width: 450px; /* İki sütun için genişlik */
+}
+.two-column li {
+    width: 50%;
+}
+
+/* Ana Kart Ayarları */
+.card {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+/* Kartın Üzerine Gelince (Hover) */
+.card:hover {
+    transform: translateY(-5px) scale(1.03); /* Hafif yukarı kaldır ve büyüt */
+    box-shadow: 0 15px 30px rgba(220, 53, 69, 0.2); /* Kırmızımsı bir gölge */
+    border-color: rgba(220, 53, 69, 0.5) !important; /* Kenarlığı belirginleştir */
+}
+
+/* Türlerin Parlama Efekti */
+.hover-white:hover {
+    color: white !important;
+    text-decoration: underline !important;
+    transition: 0.2s;
+}
+
+.pagination-red .page-link {
+    background-color: #000;
+    border-color: #333;
+    color: #fff;
+}
+
+.pagination-red .page-item.active .page-link {
+    background-color: #dc3545; /* Bootstrap Red */
+}
+
+.pagination-red .page-link:hover {
+    background-color: #222;
+    color: #dc3545;
+}
